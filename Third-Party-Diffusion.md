@@ -5,7 +5,7 @@ One use case that has evolved which places increasing burden on the volunteer PS
 
 This third party diffusion includes, in some cases, where the presence or absence of entries is leveraged by companies to point customer requests away to an external party in order to keep their own support or customer flow simplified.  
 
-## A special note to operating systems, social media giants, and other companies, projects or vendors who do this or are contemplating doing this:
+## A special note to operating systems, social media giants, and other companies, projects or vendors who introduce rate limits and refer people to resolve their issue via the PSL:
 
 # Don't.  
 
