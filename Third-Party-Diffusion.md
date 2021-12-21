@@ -16,6 +16,7 @@ In every case, the most appropriate solution to issues such as those that point 
 * For issues with Let's Encrypt, contact Let's Encrypt.
 * For issues with Cloudflare, contact Cloudflare.
 * For issues with IOS, contact Apple.
+* For issues with GitLab, contact GitLab.
 * For issues with Facebook Pixel, contact Facebook. They now have a review process for requests for addition. During that review the following things will are checked:
     - The domain(s) requested for addition have subdomains in large numbers
     - The domain(s) requested for addition do indeed appear to represent separate business entities which require cookie separation
