@@ -9,7 +9,11 @@ This third party diffusion includes, in some cases, where the presence or absenc
 
 # Don't.  
 
-Instead, address your customers directly.  While referring folks away may make for a simple tickbox next to done for your project or elegant customer service FAQ flow for you or your company, it dumps irritated folks who are affected onto the volunteers that help maintain this project.  It should go without mention that it is inappropriate to do so, but mention it we must.
+Instead, address your customers directly.  While referring folks away may make for a simple tickbox next to done for your project or elegant customer service FAQ flow for you or your company, it dumps irritated folks who are affected onto the volunteers that help maintain this project.  
+
+It should go without mention that it is inappropriate to do so, but mention it we must.
+
+The inclusion of a domain name that is core to a project may have unexpected affectations that were not desired, and should be reviewed with the support department of the referring party to ensure that they have walked you through the impacts and consequences of PSL inclusion so that you have an intentional experience / outcome with the systems/services that referred you, and have made every attempt to resolve it with them.
 
 In every case, the most appropriate solution to issues such as those that point towards having entries in the PSL should first be resolved with the referring party, as utilizing the PSL as a workaround for engineered limits likely sidesteps important security or other intentional concerns that fed the logic to have those limits.
 
