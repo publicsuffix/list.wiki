@@ -67,11 +67,13 @@ Our non-acceptance (wontfix) criteria are as follows:
 
 * We do not accept entries for use as DNS wildcards, such that e.g. 1-2-3-4.foo.tld resolves as IP address 1.2.3.4. This basically projects the security properties of the IP address space onto the domain name space, and we don't feel that is safe. IP addresses can be dynamically allocated to multiple mutually-untrusting parties; domain names generally are not.
 
-* We do not accept entries whose sole purpose is to circumvent Let's Encrypt rate limits. They have a [form](https://letsencrypt.org/docs/rate-limits/) you can use.
+* We do not accept entries whose sole purpose is to circumvent rate limits of third parties (such as Let's Encrypt rate limits - use their [form](https://letsencrypt.org/docs/rate-limits/) instead).
 
 * We do not accept entries that have the objective of getting around limitations that have been put in place by a vendor to protect internet users.  The PSL is not a 'workaround', and Pull Requests that appear to be doing this should expect to be declined.  Be thorough and candid with the rationale furnished with the request.
 
-* File Size and scale of impact of a request is a consideration.  Request modesty is important, and projects that are smaller in scale or are temporary or seasonal in nature will likely be declined.  Examples of this might be sandbox, test, lab, beta, or other exploratory nature changes or requets.
+* The PSL is a globally used resource.  PR submitters should understand that tens of millions, perhaps hundreds of millions of devices and uses may incorporate the change being requested, and need to consider if the request authentically merits such widespread inclusion.  Expanding the file size even in small ways increases the overhead for everyone.  File Size and scale of impact of a request is a consideration.  Requests being minimal is important. 
+
+* Projects that are smaller in scale or are temporary or seasonal in nature will likely be declined.  Examples of this might be private-use, sandbox, test, lab, beta, or other exploratory nature changes or requets.  It should be expected that despite whatever site or service referred a requestor to seek addition of their domain(s) to the list, projects not serving more then thousands of users are quite likely to be declined.
 
 * We now require that domains submitted as private section entries have expiration dates more than 2 years beyond the submitting date of a PR.  Please include a statement within the rationale that a] the domain name(s) submitted have at least 2 years of registration period left in them at the time of submitting the name, and b] include a commitment that you will maintain their registration in good standing with more than a year left in their term. 
 
