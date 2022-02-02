@@ -1,8 +1,8 @@
 ## Introduction
 
-In order to make the Public Suffix List as current and accurate as possible, we request that TLD registries put in place processes to keep their section of the list current and accurate. This will make sure that all sites within their TLD continue to function fully within modern browsers, in terms of the site owners' ability to set cookies and so on.
+In order to make the Public Suffix List as current and accurate as possible, the volunteers who maintain it request that TLD registries put in place processes to keep their section of the list current and accurate. This will make sure that all sites within their TLD continue to function fully within modern browsers, in terms of the site owners' ability to set cookies and so on.
 
-In addition, owners of privately-registered domains who themselves issue subdomains to mutually-untrusting parties may wish to be added to the PRIVATE section of the list.
+In addition, owners of privately-registered domains who themselves issue subdomains to mutually-untrusting parties may wish to be added to the PRIVATE section of the list.  Other projects referring their users to request PSL additions should refer to these guidelines and qualify their referral with the user prior to doing so. 
 
 The general procedure to make changes is as follows:
 
@@ -10,15 +10,15 @@ The general procedure to make changes is as follows:
 2. [View the list](https://publicsuffix.org/list/), find your top-level domain (if present), and then check the rules already there for accuracy.
 3. If there are any additions, removals or amendments to be made, create a pull request for our Github repo.
 
-Updates can be filed as either pull requests or issues, however a pull request is generally preferred, and is more rapidly actionable. Pull requests are automatically checked by our test suite, and in many cases, you can get an immediate feedback whether your submission contains some invalid rules that may cause the patch to be rejected.
+Updates should be filed as pull requests.  Issues can be submitted, however a pull request is generally preferred, and is more rapidly actionable. Pull requests are automatically checked by our test suite, and in many cases, you can get an immediate feedback whether your submission contains some invalid rules that may cause the patch to be rejected.
 
-Submissions are discussed either in the issue or in the pull request. Each submission requires validation, authentication and approval:
+Submissions are discussed either in the respective issue or pull request. Each submission requires validation, authentication and approval:
 
 - **Validation**: the patch is validated to make sure the domains are acceptable and the patch follows the [list format](https://publicsuffix.org/list/).
 - **Authentication**: the patch is authenticated to make sure the changes are legit. The exact authorization procedure depends on the type of changes (see below).
 - **Approval**: the patch is manually approved and merged. Generally, if the patch is validated and authenticated the approval is granted. However, in some cases we reject the request or encourage the submitter to alter the patch if we feel that the change will negatively impact the experience of the PSL consumers.
 
-### LoE, impacts the pace of processing, validation or merge of a contribution
+### Resourcing and Level of Effort (LoE), impacts the pace of processing, validation or merge of a contribution
 
 This project has a number of contributors, most all of whom are volunteering their spare time to process requests and maintain this resource.  To best process things in the most efficient manner, the following are some factors and dimensions that can impact the order and pace of processing by the volunteers.
 
@@ -44,6 +44,8 @@ Questions and clarifications, research or review may or may not be needed, based
 - Does every domain in the _PRIVATE_ section have at least two years remaining in the registration term?
   - Modifications take time to reach software that uses the PSL, and so it's important that domain registrations cover at least two years. In general, registrations should be done for a longer term. Note that registration periods of less than a year may result in the automatic removal of the domain. If a TLD does not allow registration for periods for at least this long, they will not be added to the PSL.
 
+Third-party and community submissions can be submitted, however the submitting party is expected to make contact with the respective domain name adminstrator, as there is a validation step in the DNS which is mandatory. (see [How to Help vs "Help"](https://github.com/publicsuffix/list/issues/1439))
+
 #### Validation of submission(s):  (ALWAYS) 
 This has a range of LoE.  These are not mutually exclusive validation techniques, and the bias is the DNS validation as it is difficult or impossible to forge.  The other methods create a burden of research for the volunteers and severely impact the pace of processing or prioritization.
 
@@ -53,11 +55,16 @@ This has a range of LoE.  These are not mutually exclusive validation techniques
 
 The first one is the most crucial.  The other two are helpful.  Having all three makes things go VERY quickly in the ICANN section.
 
+Additionally, certain PR or TLDs will undergo out-of-band validation in addition to the DNS Validation where deemed appropriate by the volunteers.  Examples of this might be where "Official" nexus edu.xx, police.xx, gov.xx or mil.xx (or linguistic equivalent xx= respective ccTLD) changes within the ICANN/IANA section or subdomain requests within .BANK, .INSURANCE, .PHARMACY or similar TLDs are very likely to be scrutinized carefully.
+
 #### Request size and complexity can also impact the LoE and pace of processing:
 
 - Is this a modification that moves entries in whole or in part from one section to another section?
-- Is this a request that has a lot of domains to validate?
-- Are there a number of clarifying questions that the contributor or the volunteers must pose?
+- Is this a request that has a lot of individual entry domains to validate?
+- Did the requestor complete a thorough response to the Pull Request Template, answering all checkboxes honestly?
+  - Are there a number of clarifying questions that the contributor or the volunteers must pose?
+  - Was/Were submitted domain(s) (PRIVATE SECTION) registration term holding an expiration date shorter than a year from the current date?
+  - Was the sorting of the entry/ies formatted according to the documented [Format](https://github.com/publicsuffix/list/wiki/Format)?
 - Is the contributor responsive to questions?
 
 
@@ -76,6 +83,8 @@ Our non-acceptance (wontfix) criteria are as follows:
 * Projects that are smaller in scale or are temporary or seasonal in nature will likely be declined.  Examples of this might be private-use, sandbox, test, lab, beta, or other exploratory nature changes or requets.  It should be expected that despite whatever site or service referred a requestor to seek addition of their domain(s) to the list, projects not serving more then thousands of users are quite likely to be declined.
 
 * We now require that domains submitted as private section entries have expiration dates more than 2 years beyond the submitting date of a PR.  Please include a statement within the rationale that a] the domain name(s) submitted have at least 2 years of registration period left in them at the time of submitting the name, and b] include a commitment that you will maintain their registration in good standing with more than a year left in their term. 
+
+* PRs citing as rationale that a company or project referred them to the PSL as a solution or as a quality review sieve or enablement means for some of their products' core feature(s) may experience long delays or non-acceptance on requests.  Wherever possible, such projects should maintain their own solutions and not make such referrals.
 
 * These non-acceptance criterea are subject to change, and the criteria listed here do not necessarily reflect the comprehensive circumstances or situations that will cause a PR not to be accepted.  Accordingly, **this list may be modified or updated at any time**, and the volunteer maintainers reserve the right to decline PR where there is a belief it has potential to introduce issues adverse to security, stability, resilience or other factors, and may do so at their discretion.
 
@@ -120,6 +129,8 @@ $ dig TXT _psl.gammaexample.com
 https://github.com/publicsuffix/list/pull/100
 ```
 This validation is sufficient to rapidly allow the volunteers to associate the administrative control of a resource to the party contributing the PR.
+
+LEAVE THESE _psl IN PLACE WITHIN YOUR ZONES POST-VALIDATION IN ORDER TO ANNOUNCE CONTINUED INCLUSION IS DESIRED.  At some point in the future, automation will be used to remove stale entries from the PSL, and missing _PSL records will be a flag used in determination of domains to remove from the PSL.
 
 #### Email Authentication
 
