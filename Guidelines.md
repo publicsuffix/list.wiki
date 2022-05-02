@@ -78,6 +78,8 @@ Our non-acceptance (wontfix) criteria are as follows:
 
 * We do not accept entries that have the objective of getting around limitations that have been put in place by a vendor to protect internet users.  The PSL is not a 'workaround', and Pull Requests that appear to be doing this should expect to be declined.  Be thorough and candid with the rationale furnished with the request.
 
+* To avoid challenges with interoperability that may come from competing namespace authority, this project follows ICP-3 and I* standards for top-level domains (TLDs).  We do not accept entries with TLDs that fall into 'Alternative' naming systems.  ICANN's Office of the CTO has published [OCTO 034 Challenges with Alternative Name Systems](https://www.icann.org/en/system/files/files/octo-034-27apr22-en.pdf)
+
 * The PSL is a globally used resource.  PR submitters should understand that tens of millions, perhaps hundreds of millions of devices and uses may incorporate the change being requested, and need to consider if the request authentically merits such widespread inclusion.  Expanding the file size even in small ways increases the overhead for everyone.  File Size and scale of impact of a request is a consideration.  Requests being minimal is important. 
 
 * Projects that are smaller in scale or are temporary or seasonal in nature will likely be declined.  Examples of this might be private-use, sandbox, test, lab, beta, or other exploratory nature changes or requets.  It should be expected that despite whatever site or service referred a requestor to seek addition of their domain(s) to the list, projects not serving more then thousands of users are quite likely to be declined.
@@ -92,7 +94,7 @@ Our non-acceptance (wontfix) criteria are as follows:
 
 ### ICANN Domains
 
-These are Top Level Domains (or their direct, affiliated subordinates) that are **delegated by the IANA**, per [ICP3](https://www.icann.org/resources/pages/unique-authoritative-root-2012-02-25-en), or new Top Level Domains with a contracting announcement from ICANN (these are in a special section within the ICANN Domains).  
+These are Top Level Domains (or their direct, affiliated subordinates) that are **delegated by the IANA**, per [ICP3](https://www.icann.org/resources/pages/unique-authoritative-root-2012-02-25-en), or new Top Level Domains with a contracting announcement from ICANN (these are in a special section within the ICANN Domains).
 
 Changes here need to either come from a representative of the registry (authenticated in a similar manner to below) or be from public sources such as a registry website.   As a general rule, the processing of _psl TXT entries in DNS using the method described in the PR allows for more rapid processing, as it allows verification via DNS ([RFC8553](https://datatracker.ietf.org/doc/rfc8553)) by tying the PR to the authority for the zone in question.
 
