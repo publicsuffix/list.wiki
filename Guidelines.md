@@ -221,6 +221,12 @@ Patches that don't pass the tests will be rejected.
 
 After submission, please follow-up to the ticket and any correspondence email regarding questions, until the ticket is closed. Also make sure that the email you listed in the pull request is valid, as we may use it for validation or private follow ups.
 
+### Expediting Propoagation in browsers/systems/languages once a Pull Request is Merged
+
+TL;DR: There is not any way to expedite.  
+
+This file is a catalog.  There is no reach this project or its volunteers have into any derivative project roadmaps other than the update of the PSL itself being detected.  More below.
+
 ### Appropriate Expectations on Derivative Propagation, Use or Inclusion 
 
 Once the PSL update includes a submission, it is important to note that the **PSL maintainers do not control the frequency of updates or inclusion of the change in the products or services that utilize the list**, how the list is used there, and most importantly **if** that derivative work will include the update (**or not**).
