@@ -221,11 +221,19 @@ Patches that don't pass the tests will be rejected.
 
 After submission, please follow-up to the ticket and any correspondence email regarding questions, until the ticket is closed. Also make sure that the email you listed in the pull request is valid, as we may use it for validation or private follow ups.
 
-### Expediting Propoagation in browsers/systems/languages once a Pull Request is Merged
+### Expediting Propagation in Browsers (Etc) Once a Pull Request is Merged
 
-TL;DR: There is not any way to expedite.  
+**TL;DR: Unfortunately, there is no way to expedite.**
 
-This file is a catalog.  There is no reach this project or its volunteers have into any derivative project roadmaps other than the update of the PSL itself being detected.  More below.
+Project volunteers often have cycles that could be addressing other people's Pull Requests lost to answering questions or request emails related to how to nudge browsers or other integrators of the PSL to update their stuff.  So often, in fact, that it was necessary to write this wiki section.
+
+The PSL is just a list.
+
+As a submitter, the good news is that you have done what you can within what control by submitting a PR that was mergeable, and hopefully did so without iterations with the reviewer team.  Project volunteers have done what they can control within the review/merging process.  Merging the pull request in to the PSL and updating it to include changes is the edge of the horizon of control for the project volunteers. 
+
+The bad news is that there is no reach this project or PSL volunteers have into any derivative project roadmaps other than the update of the PSL itself being detected, if those projects do so.
+
+More detail below.
 
 ### Appropriate Expectations on Derivative Propagation, Use or Inclusion 
 
