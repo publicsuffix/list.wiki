@@ -13,7 +13,7 @@ Instead, address your customers directly.  While referring folks away may make f
 
 It should go without mention that it is inappropriate to do so, but mention it we must.  The volunteer resourcing drain is annoying and disrespectful, but it is secondary to a crucially important fact about the private section of the PSL.
 
-While the #ICANN section is from a root-down authority, the #PRIVATE section comes from the public (irony noted), and there should zero trust or security assumptions about these entries.
+### The #PRIVATE section comes from the public (irony noted). There should _zero trust_ or security assumptions made about these entries.
 
 The inclusion of a domain name that is core to a project may have unexpected affectations that were not desired, and should be reviewed with the support department of the referring party to ensure that they have walked you through the impacts and consequences of PSL inclusion so that you have an intentional experience / outcome with the systems/services that referred you, and have made every attempt to resolve it with them.
 
