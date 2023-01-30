@@ -98,6 +98,8 @@ These are Top Level Domains (or their direct, affiliated subordinates) that are 
 
 Changes here need to either come from a representative of the registry (authenticated in a similar manner to below) or be from public sources such as a registry website.   As a general rule, the processing of _psl TXT entries in DNS using the method described in the PR allows for more rapid processing, as it allows verification via DNS ([RFC8553](https://datatracker.ietf.org/doc/rfc8553)) by tying the PR to the authority for the zone in question.
 
+Priority/expedited processing is given to changes provided through the PSL ICANN JSON Automation, followed by requests that are validated to originate from the respective IANA listed contact which are complete and can be verified via DNS validation against a public resolver for the affected zone(s).
+
 ### Private Domains
 
 For private domains we need to confirm that the person submitting the request is an authorized representative of the domain owner. **We will not accept patches submitted by third party users of the service**.
