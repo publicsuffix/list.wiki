@@ -10,6 +10,14 @@ This page collects all the issues affecting the current design of today's PSL. T
 
   This makes harder to consider patches such as https://github.com/publicsuffix/list/pull/277 that requires the merge of 19k `.NAME` rules.
 
+- Intentional expression of intentional subdomain function is too blunt
+
+  When a domain owner is using the PSL to express the manner in which there is preference of handling, it could be more crisp and deliberate.  Example: Domain owner seeks that cookies should exist in the subspace for foo.bar.com but may want to have/not have wildcard certificates issued for those same subspaces.
+
+- Variance in the `*` or `!` interpretation and use
+
+  For some of the more deliberately expressed entry use-cases, there seems to be variation in the use of ! or * prefixes which conflict; or, variance in the manner in which these are implemented in services, software or systems that utilize the PSL exist; or, some of these entries are ignored, not imported or used
+
 - More richful format
 
   Use something different than a simple list of strings, that allows extensibility and extra fields. A possible alternative is either JSON or YAML.
