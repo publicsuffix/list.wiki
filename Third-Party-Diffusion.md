@@ -11,7 +11,7 @@ This third party diffusion includes, in some cases, where the presence or absenc
 
 Instead, address your customers directly.  While referring folks away may make for a simple tickbox next to done for your project or elegant customer service FAQ flow for you or your company, it dumps irritated folks who are affected onto the volunteers that help maintain this project.  
 
-It should go without mention that it is inappropriate to do so, but mention it we must.  The volunteer resourcing drain is annoying and disrespectful, but it is secondary to a crucially important fact about the private section of the PSL.
+It should go without mention that it is inappropriate to do so, but mention it we must.  The volunteer resourcing drain is annoying and disrespectful, but it is secondary to directing your customers/clients to potentially request things that might break their websites if not handed off after careful qualification BEFORE handing them off. It is also a crucially important fact about the private section of the PSL that it infers ZERO security.
 
 ### The #PRIVATE section comes from the public (irony noted). There should _zero trust_ or security assumptions made about these entries.
 
@@ -21,6 +21,7 @@ In every case, the most appropriate solution to issues such as those that point 
 
 * For issues with Let's Encrypt, contact Let's Encrypt.
 * For issues with Cloudflare, contact Cloudflare.
+* For issues with Adsence Subdomains, contact [Google Adsense Support](https://support.google.com/adsense/gethelp)
 * For issues with IOS, contact Apple.
 * For issues with GitLab, contact GitLab.
 * For issues with Facebook Pixel, contact Facebook. They now have a review process for requests for addition. During that review the following things will are checked:
