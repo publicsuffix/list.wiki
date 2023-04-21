@@ -176,6 +176,7 @@ Prepare your change. Here's some rules to keep in mind:
    foo.example.com
    ```
 
+### Sort your submission correctly (IMPORTANT)
 - Keep the list of suffix (if more than one) in alphabetical order. Sort first by the TLD, then the first label to the left of the TLD, and so forth. For example, the following is sorted by TLD first (`com`, `invalid`, `net`, `org`, `test`), then within each TLD, sorted by the first label (`example`), then, for entries with more labels, each label is sorted, with shorter entries appearing first:
 
    ```
