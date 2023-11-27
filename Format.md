@@ -75,25 +75,40 @@ $ cat file.txt | psl-sort
 Here is an example (incomplete) list section. The rules are numbered, but the numbers would not appear in the real file:
 
             1. com
-            
-            2. *.jp
+            2. *.foo.com
+            3. *.jp
             // Hosts in .hokkaido.jp can't set cookies below level 4...
-            3. *.hokkaido.jp
-            4. *.tokyo.jp
+            4. *.hokkaido.jp
+            5. *.tokyo.jp
             // ...except hosts in pref.hokkaido.jp, which can set cookies at level 3.
-            5. !pref.hokkaido.jp
-            6. !metro.tokyo.jp
+            6. !pref.hokkaido.jp
+            7. !metro.tokyo.jp
         
 The example above would be interpreted as follows, in the case of cookie-setting, and using "foo" and "bar" as generic hostnames:
 
+1:
 * Cookies **may** be set for foo.com.
+
+2:
+* Cookies may not be set for bar.foo.com.
+* Cookies **may** be set for example.bar.foo.com.
+
+3:
 * Cookies **may** be set for foo.bar.jp.
 * Cookies **_may not_** be set for bar.jp.
+
+4:
 * Cookies **may** be set for foo.bar.hokkaido.jp.
 * Cookies **_may not_** be set for bar.hokkaido.jp.
+
+5:
 * Cookies **may** be set for foo.bar.tokyo.jp.
 * Cookies **_may not_** be set for bar.tokyo.jp.
+
+6:
 * Cookies **may** be set for pref.hokkaido.jp because the exception overrides the previous rule.
+
+7:
 * Cookies **may** be set for metro.tokyo.jp, because the exception overrides the previous rule.
 
 ## Formal algorithm
