@@ -60,9 +60,20 @@ This is a simple Ruby script (called `psl-sort`) you can use to sort entries in 
 #!/usr/bin/env ruby
 
 input  = STDIN.read.split("\n")
-output = input.sort_by { |x| x.split(".").reverse.join(".") }
+output = input.sort_by { |x| x.split(".").reverse }
 
 puts output.join("\n")
+```
+
+and the same in Python
+```python
+#!/usr/bin/env python3
+
+import sys
+lines = sys.stdin.readlines()
+sorted_lines = sorted(lines, key=lambda x: list(reversed(x.split("."))))
+for line in sorted_lines:
+    print(line.strip())
 ```
 
 Usage:
