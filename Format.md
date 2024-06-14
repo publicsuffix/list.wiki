@@ -100,6 +100,8 @@ The example above would be interpreted as follows, in the case of cookie-setting
 1:
 * Cookies **may** be set for foo.com.
 
+(WARNING: Many libraries interpret `*.foo.com` as implying `foo.com`. So this would behave differently. See: https://github.com/publicsuffix/list/issues/694)
+
 2:
 * Cookies may not be set for bar.foo.com.
 * Cookies **may** be set for example.bar.foo.com.
