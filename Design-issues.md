@@ -6,6 +6,10 @@ This page collects all the issues affecting the current design of today's PSL. T
 
   This is a static list.  When list is infrequently updated this is a speed enhancement as a local source file, but when updates occur it can lead to stale behavior (a common example of this was during the 2014+ nTLDs sometimes being sent to search vs DNS by omnibox browsers with an old version of PSL locally, where an OS or software update that would update to catch up and remedy may have had long spans between)
 
+- Rename "ICANN" section to "IANA" section 
+
+  Fundamentally, the upper section being named "ICANN" was perhaps a less good choice than "IANA", it has been suggested this be renamed, but there are a number of automations that this would break, and we suspect that there would also be a cascading issue out to the consumers and users of the list to make this change.    Juice/Squeeze ratio on this : low
+
 - Power User Considerations - referral entries
 
   CDN / Cloud or other providers' needs for frequent updates or large inclusion blocks might merit considering the PSL including a new record type to refer a subsequent lookup to those providers' self-managed entries or evolving considerations such as DNS-based standards as they emerge, such as DBOUND via the IETF
@@ -32,11 +36,11 @@ This page collects all the issues affecting the current design of today's PSL. T
 
 - Split private vs non-private
 
-  There have been an increasing demand to separate the two lists for better management and reduce on-the-fly parsing.
+  Suggestions have come to separate the two lists for better management and reduce on-the-fly parsing.
 
-- Convert to A-labels
+- Potentially Convert to using all A-labels
 
-  No UTF-8 please. (Follow [Universal Acceptance Steering Group](https://uasg.tech) recommendations.)
+  While using the raw Unicode string mitigates all the legacy and mixed IDN implementation variations in encoding standards that have ocurred across the past three decades, some purists would prefer to break legacy use cases and force use of the most recent standards.  The project has deferred decision on this to browsers as the key consumer and use case.  For those who do not like backward compatibility, or rendering early adopter domains broken, we can consider following ICANN's [Universal Acceptance Steering Group](https://uasg.tech) recommendations and switch to A-Label TLD representation.  In plain talk, this means punycode TLDs being listed instead of Unicode TLDs (ex xn--fiqs8s vs 中国)
 
 - Wildcard
 
