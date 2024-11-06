@@ -19,5 +19,5 @@ Here are some additional informational resources
 * [Learn More Detail](https://publicsuffix.org/learn/)
 * [About the PSL](https://publicsuffix.org/list/)
 * [See the list](https://publicsuffix.org/list/public_suffix_list.dat)
-* [Atom change feed](https://github.com/publicsuffix/list/commits/master.atom)
+* [Atom change feed](https://github.com/publicsuffix/list/commits/main.atom)
 * [Submitting Amendments](https://publicsuffix.org/submit/)
