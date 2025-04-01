@@ -156,8 +156,11 @@ Here is an algorithm for determining the Public Suffix of a domain. (Note: it ma
 - If more than one rule matches, the prevailing rule is the one which is an exception rule.
 - If there is no matching exception rule, the prevailing rule is the one with the most labels.
 - If the prevailing rule is a exception rule, modify it by removing the leftmost label.
-- The public suffix is the set of labels from the domain which match the labels of the prevailing rule, using the matching algorithm above.
+- The public suffix is the set of labels from the domain which match the labels of the prevailing rule, using the matching algorithm above. A trailing dot shall be added if the domain included one. (See [Note 1](#note-1))
 - The registered or registrable domain is the public suffix plus one additional label.
+
+##### Note 1:
+Callers of the algorithm usually cannot determine if the domain to be queried is an FQDN but may treat `example.com` and `example.com.` as distinct. To support this, the algorithm should retain that distinction. This means looking up `example.com` should yield `com` while looking up `example.com.` should yield `com.` as the public suffix.
 
 ## Divisions
 
